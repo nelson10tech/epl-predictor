@@ -2,7 +2,7 @@
   "source": "openfootball/football.json",
   "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
   "license": "Public Domain",
-  "fetched_at": "2026-11-29T07:22:44.869237+00:00",
+  "fetched_at": "2026-11-29T20:29:17.758328+00:00",
   "fixtures": [
     {
       "date": "2026-12-02",
