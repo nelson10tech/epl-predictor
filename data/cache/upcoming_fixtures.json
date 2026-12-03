@@ -2,78 +2,8 @@
   "source": "openfootball/football.json",
   "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
   "license": "Public Domain",
-  "fetched_at": "2026-12-02T02:21:08.876244+00:00",
+  "fetched_at": "2026-12-03T07:12:18.037536+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Aston Villa",
-      "away_team": "Everton"
-    },
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Bournemouth",
-      "away_team": "Brighton"
-    },
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Brentford",
-      "away_team": "Arsenal"
-    },
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Chelsea",
-      "away_team": "Crystal Palace"
-    },
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Coventry",
-      "away_team": "Ipswich"
-    },
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Hull",
-      "away_team": "Nott'm Forest"
-    },
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Liverpool",
-      "away_team": "Sunderland"
-    },
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Man City",
-      "away_team": "Leeds"
-    },
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Newcastle",
-      "away_team": "Man United"
-    },
-    {
-      "date": "2026-12-02",
-      "season": "2627",
-      "kickoff": "20:00",
-      "home_team": "Tottenham",
-      "away_team": "Fulham"
-    },
     {
       "date": "2026-12-05",
       "season": "2627",
