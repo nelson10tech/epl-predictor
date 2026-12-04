@@ -1,43 +1,43 @@
 {
   "performance_type": "live_prospective",
   "historical_backtest_included": false,
-  "predictions_recorded": 2276,
-  "settled_predictions": 1368,
+  "predictions_recorded": 2316,
+  "settled_predictions": 1544,
   "models": {
     "2.0": {
       "model": "Enhanced Dixon-Coles V2",
-      "predictions_recorded": 1138,
-      "settled_predictions": 684,
+      "predictions_recorded": 1158,
+      "settled_predictions": 772,
       "overall": {
-        "sample_size": 684,
-        "accuracy": 0.44883040935672514,
-        "log_loss": 1.0521902749407364,
-        "brier_score": 0.2123122797164496,
-        "ranked_probability_score": 0.22253731408322275
+        "sample_size": 772,
+        "accuracy": 0.4689119170984456,
+        "log_loss": 1.032118129331768,
+        "brier_score": 0.2073397927087613,
+        "ranked_probability_score": 0.2128112650357997
       },
       "rolling": {
         "last_20": {
           "sample_size": 20,
-          "accuracy": 0.35,
-          "log_loss": 1.0158519096985679,
-          "brier_score": 0.2035576761676531,
-          "ranked_probability_score": 0.19818139594550715
+          "accuracy": 0.65,
+          "log_loss": 0.8538139290759098,
+          "brier_score": 0.16310415490023403,
+          "ranked_probability_score": 0.13430933665103267
         },
         "last_50": {
           "sample_size": 50,
-          "accuracy": 0.36,
-          "log_loss": 1.0711059625079542,
-          "brier_score": 0.21816682789432768,
-          "ranked_probability_score": 0.2001635278613079
+          "accuracy": 0.64,
+          "log_loss": 0.8607936665029059,
+          "brier_score": 0.1649461422070219,
+          "ranked_probability_score": 0.13500546989290385
         }
       },
       "season_to_date": {
         "season": "2627",
-        "sample_size": 684,
-        "accuracy": 0.44883040935672514,
-        "log_loss": 1.0521902749407364,
-        "brier_score": 0.2123122797164496,
-        "ranked_probability_score": 0.22253731408322275
+        "sample_size": 772,
+        "accuracy": 0.4689119170984456,
+        "log_loss": 1.032118129331768,
+        "brier_score": 0.2073397927087613,
+        "ranked_probability_score": 0.2128112650357997
       },
       "status": {
         "level": "normal",
@@ -46,38 +46,38 @@
     },
     "3.0": {
       "model": "V3 Ensemble",
-      "predictions_recorded": 1138,
-      "settled_predictions": 684,
+      "predictions_recorded": 1158,
+      "settled_predictions": 772,
       "overall": {
-        "sample_size": 684,
-        "accuracy": 0.45321637426900585,
-        "log_loss": 1.0518413721537458,
-        "brier_score": 0.21214478355456537,
-        "ranked_probability_score": 0.22217361044760758
+        "sample_size": 772,
+        "accuracy": 0.4727979274611399,
+        "log_loss": 1.032415959824005,
+        "brier_score": 0.20736137286416217,
+        "ranked_probability_score": 0.21278708278615233
       },
       "rolling": {
         "last_20": {
           "sample_size": 20,
-          "accuracy": 0.35,
-          "log_loss": 1.017103771393,
-          "brier_score": 0.20409886709877828,
-          "ranked_probability_score": 0.1990936958613499
+          "accuracy": 0.65,
+          "log_loss": 0.8644735142731402,
+          "brier_score": 0.1659312548687824,
+          "ranked_probability_score": 0.13788712979499262
         },
         "last_50": {
           "sample_size": 50,
-          "accuracy": 0.36,
-          "log_loss": 1.0666339263156999,
-          "brier_score": 0.21723171460265406,
-          "ranked_probability_score": 0.19911601619390812
+          "accuracy": 0.64,
+          "log_loss": 0.8688564767005126,
+          "brier_score": 0.16705845355310867,
+          "ranked_probability_score": 0.13820646625660454
         }
       },
       "season_to_date": {
         "season": "2627",
-        "sample_size": 684,
-        "accuracy": 0.45321637426900585,
-        "log_loss": 1.0518413721537458,
-        "brier_score": 0.21214478355456537,
-        "ranked_probability_score": 0.22217361044760758
+        "sample_size": 772,
+        "accuracy": 0.4727979274611399,
+        "log_loss": 1.032415959824005,
+        "brier_score": 0.20736137286416217,
+        "ranked_probability_score": 0.21278708278615233
       },
       "status": {
         "level": "normal",
@@ -87,39 +87,39 @@
   },
   "default_live_model_version": "2.0",
   "overall": {
-    "sample_size": 684,
-    "accuracy": 0.44883040935672514,
-    "log_loss": 1.0521902749407364,
-    "brier_score": 0.2123122797164496,
-    "ranked_probability_score": 0.22253731408322275
+    "sample_size": 772,
+    "accuracy": 0.4689119170984456,
+    "log_loss": 1.032118129331768,
+    "brier_score": 0.2073397927087613,
+    "ranked_probability_score": 0.2128112650357997
   },
   "rolling": {
     "last_20": {
       "sample_size": 20,
-      "accuracy": 0.35,
-      "log_loss": 1.0158519096985679,
-      "brier_score": 0.2035576761676531,
-      "ranked_probability_score": 0.19818139594550715
+      "accuracy": 0.65,
+      "log_loss": 0.8538139290759098,
+      "brier_score": 0.16310415490023403,
+      "ranked_probability_score": 0.13430933665103267
     },
     "last_50": {
       "sample_size": 50,
-      "accuracy": 0.36,
-      "log_loss": 1.0711059625079542,
-      "brier_score": 0.21816682789432768,
-      "ranked_probability_score": 0.2001635278613079
+      "accuracy": 0.64,
+      "log_loss": 0.8607936665029059,
+      "brier_score": 0.1649461422070219,
+      "ranked_probability_score": 0.13500546989290385
     }
   },
   "season_to_date": {
     "season": "2627",
-    "sample_size": 684,
-    "accuracy": 0.44883040935672514,
-    "log_loss": 1.0521902749407364,
-    "brier_score": 0.2123122797164496,
-    "ranked_probability_score": 0.22253731408322275
+    "sample_size": 772,
+    "accuracy": 0.4689119170984456,
+    "log_loss": 1.032118129331768,
+    "brier_score": 0.2073397927087613,
+    "ranked_probability_score": 0.2128112650357997
   },
   "status": {
     "level": "normal",
     "message": "No material live deterioration is visible at the current sample size."
   },
-  "updated_at": "2026-12-03T07:12:19.783118+00:00"
+  "updated_at": "2026-12-04T07:54:25.374641+00:00"
 }
