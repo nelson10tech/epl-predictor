@@ -1134,6 +1134,48 @@
       "model_version": "3.0",
       "data_through": "2026-12-14",
       "xg_enabled": true
+    },
+    {
+      "prediction_id": "242116172f9b35db68bc3c71",
+      "fixture_key": "2027-01-01|20:00|Leeds|Everton|2.0",
+      "prediction_created_at": "2026-12-19T12:00:11.774310+00:00",
+      "fixture_date": "2027-01-01",
+      "kickoff": "20:00",
+      "kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "home_team": "Leeds",
+      "away_team": "Everton",
+      "home_win_probability": 0.5260911644648804,
+      "draw_probability": 0.27771909270656175,
+      "away_win_probability": 0.19618974282855792,
+      "expected_home_goals": 1.6482488072980241,
+      "expected_away_goals": 0.8068557481608228,
+      "most_likely_score": "1-1",
+      "model": "Enhanced Dixon-Coles V2",
+      "app_version": "3.0",
+      "model_version": "2.0",
+      "data_through": "2026-12-14",
+      "xg_enabled": true
+    },
+    {
+      "prediction_id": "04ec3f21c7cad0bc6eab60e1",
+      "fixture_key": "2027-01-01|20:00|Leeds|Everton|3.0",
+      "prediction_created_at": "2026-12-19T12:00:11.774310+00:00",
+      "fixture_date": "2027-01-01",
+      "kickoff": "20:00",
+      "kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "home_team": "Leeds",
+      "away_team": "Everton",
+      "home_win_probability": 0.5153782309647686,
+      "draw_probability": 0.2811916300933356,
+      "away_win_probability": 0.2034301389418958,
+      "expected_home_goals": 1.6482488072980241,
+      "expected_away_goals": 0.8068557481608228,
+      "most_likely_score": "1-1",
+      "model": "V3 Ensemble",
+      "app_version": "3.0",
+      "model_version": "3.0",
+      "data_through": "2026-12-14",
+      "xg_enabled": true
     }
   ]
 }
