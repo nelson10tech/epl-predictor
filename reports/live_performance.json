@@ -1,12 +1,12 @@
 {
   "performance_type": "live_prospective",
   "historical_backtest_included": false,
-  "predictions_recorded": 2854,
+  "predictions_recorded": 2878,
   "settled_predictions": 1794,
   "models": {
     "2.0": {
       "model": "Enhanced Dixon-Coles V2",
-      "predictions_recorded": 1427,
+      "predictions_recorded": 1439,
       "settled_predictions": 897,
       "overall": {
         "sample_size": 897,
@@ -46,7 +46,7 @@
     },
     "3.0": {
       "model": "V3 Ensemble",
-      "predictions_recorded": 1427,
+      "predictions_recorded": 1439,
       "settled_predictions": 897,
       "overall": {
         "sample_size": 897,
@@ -121,5 +121,5 @@
     "level": "normal",
     "message": "No material live deterioration is visible at the current sample size."
   },
-  "updated_at": "2026-12-19T12:00:14.650086+00:00"
+  "updated_at": "2026-12-20T04:56:32.487940+00:00"
 }
