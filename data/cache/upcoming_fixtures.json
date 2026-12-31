@@ -2,57 +2,8 @@
   "source": "openfootball/football.json",
   "source_url": "https://raw.githubusercontent.com/openfootball/football.json/master/2026-27/en.1.json",
   "license": "Public Domain",
-  "fetched_at": "2026-12-30T23:45:19.111262+00:00",
+  "fetched_at": "2026-12-31T06:15:41.687299+00:00",
   "fixtures": [
-    {
-      "date": "2026-12-30",
-      "season": "2627",
-      "kickoff": "19:30",
-      "home_team": "Coventry",
-      "away_team": "Brentford"
-    },
-    {
-      "date": "2026-12-30",
-      "season": "2627",
-      "kickoff": "19:30",
-      "home_team": "Crystal Palace",
-      "away_team": "Bournemouth"
-    },
-    {
-      "date": "2026-12-30",
-      "season": "2627",
-      "kickoff": "19:30",
-      "home_team": "Fulham",
-      "away_team": "Arsenal"
-    },
-    {
-      "date": "2026-12-30",
-      "season": "2627",
-      "kickoff": "19:30",
-      "home_team": "Man United",
-      "away_team": "Sunderland"
-    },
-    {
-      "date": "2026-12-30",
-      "season": "2627",
-      "kickoff": "19:30",
-      "home_team": "Newcastle",
-      "away_team": "Nott'm Forest"
-    },
-    {
-      "date": "2026-12-30",
-      "season": "2627",
-      "kickoff": "20:15",
-      "home_team": "Aston Villa",
-      "away_team": "Liverpool"
-    },
-    {
-      "date": "2026-12-30",
-      "season": "2627",
-      "kickoff": "20:15",
-      "home_team": "Ipswich",
-      "away_team": "Chelsea"
-    },
     {
       "date": "2027-01-01",
       "season": "2627",
