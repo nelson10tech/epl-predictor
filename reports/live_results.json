@@ -14910,6 +14910,1686 @@
       "actual_result": "D",
       "actual_home_goals": 1,
       "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "3951da216232bdca71c43847",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "e5c9219be0907143b4c96d90",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "ce85a6c9b08be5196336229e",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "e3990facac0d46810ea8489a",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "82023daa91ffaea3a687f4f3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "d0dde5d0b3fc43fdcb10c981",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "2d75801d9dd4cdabfdbf2894",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "5080185ef69ba64ae3919e75",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "d79a61249ba708af32b80049",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "975365132e1a9f2e7daa8c5f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "7a916479082766ed5391fbdb",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "960c9c725ce37944cf11a786",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "52ead1279a22301afeb34667",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "f06b2e51091f85628e32a7ee",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "0d4efcb2615ba467ffdee7f2",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "69c366508d71346730ee5b09",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "b7589c1e76209d167d87e87f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "631dc1dfba76667fa2bcb29a",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "2084e3a445b47fe4fcff4fba",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "4d37bd3b2f26c0b0bc966226",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "ff22fa34262a5038e606070f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "da8a1034a29d209a08ffce33",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "d5493d2b5a2f27587db25408",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "4ef47ce9f7e32761c5ae7d92",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "e0f7e1b138abfc9f80d88416",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "6fa41b0db7a52d7872ec14b4",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "684fd746c1ea526337f97034",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "dc8d35f6ecb39447a852ad1c",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "bbccd39caf2d2512c20a00ff",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "6f27d747a223f3983f0faadb",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "98aa0c5c3c455d5f42b13899",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "8246a4fbe01dd17ce06dc4c3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "5f69bc9bc55541bbf93204ae",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "f9ee09df461bef0f9f73cba2",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "9f92c4a7afe813b613efc937",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "e00d9b1d0c40c198af5b2eb9",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "897f95731f149a192c3f2200",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "62cd06e33b165cbb435f5516",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "73348e8e9b3893f1b66c6d97",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "f7c7947378e7a9cf745194be",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "35d1fc4b488aa20b0160dfc3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "34f9e0992b0cef5e243e0de4",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "8f89ef63c7c74dcb587b6173",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "3e84468c2603bc74b4696099",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "d3feaeac39d7afc6c849d0d6",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "d4216933ab9a3ecef5f52eba",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "f22f7a754f5f7b5103dc53b1",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "528d2c983816634980d5eafc",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "91222e36d32d5ac4dbb87cca",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "dd0ed19b58a2df17760125c9",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "9869fd55183bca62e448f734",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "44bc69555136501c9b599d93",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "048e0922181f73e296b90798",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "3b3c0a8ccf08ed65f21f26a4",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "f2640b07c08f87678cfd6314",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "4e9dda7eeb12bc5e1f41e94e",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "887bcb170eb48be1f4343a5d",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "155a14cd80d4f5df4be0b9a9",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "4ab4a166cf9842e1394cb126",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "fe4493e95e1480df03dc4049",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "0b333829f6b83c21ce1b4904",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "13cd98076339f07627e5a5fc",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "821cbe59e23e8ad31e9c9300",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "ec65840c177c6be8c970adce",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "366822338cd6aeb622c9d8e3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "c4bdfc14c33b5e23ad68ae03",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "6f6b4f0481c84e22ef55cb13",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "d48f5f4840cf8484cb9800c4",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "85eb8f8e1cb8e4f1cb2af657",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "e902c4044b54798452eef56f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "89a0502519c343a8ad238d31",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "89be5271f9c7947cea176d37",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "7fa35cb929643839e83e8b5f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "50445e0b5fc54d11119891f8",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "251b3feae9a21b21ba72ddb6",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "2530b3695264f97177e72587",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "ff13c80cb5426425247af597",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "6cbb04d2b7222da3f36c5286",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "3b24776836366ec5dae533be",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "8ea3897ec5a06df8ae67bffb",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "3f6fcd2c71b4c4a7232bf5b7",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "4c05f85da0bf68390d37dd12",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "d7738c443562be3699edf5d0",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "5504f41b59b59cf3729b1e95",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "b43715df12f6e8cdcaa020a8",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "0c299053a2ec3973d3995a96",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "5098fb9351ffd8b000d05291",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "f57e76907d6e27e16ac33443",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "e354368e597727e5bd136990",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "b470c78fa968673d75a24d07",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "3dc63ac66ec4fa2d7f228565",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "c764159b9297b05e4a2da797",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "9d0429f1d6542c1ed020ae9b",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "766eb32fdd859a1c08456d36",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "545ed4102b6189a0a87a96ca",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "6252f1d42a1173ef67b1f8d3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "aa4751836f07cdf3069909c8",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "675dd9abafce5b70c1cf8802",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "0ac90613104c10326226b7b5",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "e0450deadac4bca703b9962a",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "3428c48bf2d5767e2b7b3f24",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "52b14ee7ca2900563ca4cb7c",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "c82470daea5778051b6d0617",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "55ddd07e5c5eb1c9d9a39360",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "78c65eb1cb0d00a6b044d40b",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "cb7a90ac9c93602fa0ff2963",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "5da5ee003d2896a9779c6c33",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "b962ee4426007466914e84f2",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "20ab993c43ea091fb43f4499",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "a977f156a7a72458e1f62e13",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "6ce33acfe4fa53d43397bac6",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "75daafc27245d264570f48be",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "9599251814e8dc9386468c2b",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "4b35469e73338d1978576db0",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "456cc724df0380c27406a5c4",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "52b2f83099d35f0131a46a9e",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "8d73c2254fdf9c05b2975aab",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "44f553efc91c3419246b83a7",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "163d93e3114c16672e3c7b50",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "fc53efb09a13352b3d6d30f3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "0d3eb0e48dff26996f2748f3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "dd584fbd2de254c7505487cd",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "7e570951ea77df8cd9ae4d31",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "2514ba9df5075923970f0f29",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "99100d9b0cff6ea56c829e66",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "46097f8651430c7237ef3746",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "a96a34e6b45a9eb0e1874edf",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "67c3ceb41eef76dc0dc90775",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "031623e93577d01b6b1fbcbb",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "7f624f9d4bbd02d519221180",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "a5822715bdeba7a7bb1e1126",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "125476739faafbc386bf42bc",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "fe2033ad9ea3bd59c462e84d",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "4360ac12c7a3d8d9da913e65",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "24c79643b9de93955ab7ffe1",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "4e030996b0bad70729cb45e9",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "ad81f7453786d9dbc9f04eca",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "92a12d96091bc4098529581a",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "952125e53b8661a694cc958f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "af3c46bc496eab5dff3f74ee",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "f16aae1d16cb7a3a314e467a",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "aa8c5ea531f17fe2cc3cd029",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "f49571d8e1c62e57c9ff9274",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "6daf4ed7b7beedcdd634e781",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "866e6fbec67242aab6776cca",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "0aea0995f0627577833480f2",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "cd4861010e68d3e8078ccac3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "030be2fa72245465074db026",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "1fb019ac5231ab0b6e412638",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "4442afe864121dd199164275",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "2e91626b3241e0554b0f4eac",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "0ded446c650ffd4005bb150b",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "947b5e6a64205b5a75549b3a",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "0f593906398de6f62c3c9c44",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "af2308532fc9bb1eb4d43174",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "0e93cc27821c21d21ba2f8c0",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "c79a4182efc7b08a35cc819f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "07b03f156dff1eff9fbb92be",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "0fdae4a1459f5d492ea5e018",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "ffe7e80b1d2c01ebedbec35b",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "0a6c40773fb1d2c763005d26",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "6f9b462b7753babcd39b44e3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "db371bad6f5dac33a2a8c27b",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "a8a00e61d462898e9a7d9015",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "676948c3ccc8e99787234c36",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "4928c3361713b0d7d63ced37",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "6319344e4784c771e331383d",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "58279d2930392664cc3d42f7",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "81cb4dbfb62acbf4cee649e4",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "01638d62607397f18b0b6b60",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "7a5de77d7a72499d85f6cc78",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "fea2c0046c1a626c3b9afc08",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "4856365768b9810fc000dcbf",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "861de74d58b5e12c20cf4f36",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "2e211c8e953c0ac0ffd18198",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "4d56c7fca8730a0dfc400bb4",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "ae876e8ac8d47729c3d293e2",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "66fa0e93559f952360d6df89",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "322c49f955968c78ef3b6268",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "6daa318849af431868d1f05a",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "834d6e562414b9ea09295995",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "c6528440de7883c2fb0b8d9d",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "ea60228f1e14ef53ef4f9e19",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "c4ecf5a7db634f27507f4537",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "74868bca41a5d1625c2b026d",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "9d1f5912be904cee6f1b7da0",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "9097e70be0241273a03c39e7",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "eec28ad76520474fd9bea824",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "0da4e7c9886856cd5aa63542",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "d537ecbf9a8b612797299a7d",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "b55a9152d300a004122fadc8",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "ebda8a98edb278a68fc49e9e",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "87f575f442a2767d5a18afbe",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "9f272e03c264a3893b462898",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "35f72aaa735118494b6e4382",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "48d7534a193368960adda185",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "7a371d83eeb10cfffe54bf20",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "588f48ca6a7adfeec45690ff",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "9e03fd6bce99719288e16c10",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "1ee3ad2201ea27ac49f4365c",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "e05cf9d7de10dc55d2149058",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "6747f8945d3c351a36c4f9a1",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "393639d4ce56bf5a55fdc656",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "02d655479556448cd987967d",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "8d2ddb9a0226ea2f8e1b9258",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "5888a0623405f0f575f2a024",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "6e7e6366f68bd40326f1c17c",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "a0a0dfa564e63513f3fc1320",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "443cd947771c279fb24c8aa8",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "85edd1898b826656c0d62c47",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 1,
+      "actual_away_goals": 1
+    },
+    {
+      "prediction_id": "650e9772d6d154303b50e440",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "04718fbe8bc2760936d7a8f8",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 0,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "cb0dd0a65c1a20a2f2711810",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "4db12833411586fb6399d839",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "09f04c08fe2ac5c7eb0d107f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "eb27a6e7f1285a5055d6c66e",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "6238bc3953468df6e41eb203",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "49447d7b6d9e605d9d34b02a",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "10e6e36dd1366de7499ddc4f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "c2d8e4dbfc046e8a4bbd93a8",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "b16a307865f106fd6a33a6b1",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "0888ca5cc060105b3a2295dc",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "963a4a9b9ca50c18329958d6",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "9541492e46c818f8232b3c25",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "0227bb1e67100b31fe4407ad",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "5679b9444d8ca616ede02243",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "e425dda840f7250c71431db9",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "f118664754f83857bab50f43",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 3
+    },
+    {
+      "prediction_id": "710d1022a34945a3263c9b98",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "b5edad03ac30b62935518cc3",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "b99c375009f7db18a926cfe9",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "87e753e319166e08980c5120",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 1,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "37b2bcc22597475c7b915421",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "7468581d94313d929207654b",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "H",
+      "actual_home_goals": 2,
+      "actual_away_goals": 0
+    },
+    {
+      "prediction_id": "71fb8285d13f8fdcaf214578",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "912dde51a102e1156219d09b",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "D",
+      "actual_home_goals": 2,
+      "actual_away_goals": 2
+    },
+    {
+      "prediction_id": "98da6ee65fbdc542db62825f",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "f91874a08037f8e3b920e811",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 2,
+      "actual_away_goals": 5
+    },
+    {
+      "prediction_id": "8f68469f83ae59c731a57aff",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
+    },
+    {
+      "prediction_id": "5a59f63cfe31e7c082da328e",
+      "settled_at": "2026-12-31T14:36:47.438214+00:00",
+      "actual_result": "A",
+      "actual_home_goals": 0,
+      "actual_away_goals": 4
     }
   ]
 }
